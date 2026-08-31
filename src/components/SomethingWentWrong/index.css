@@ -1,0 +1,33 @@
+.error-container {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+}
+
+.error-icon {
+  font-size: 65px;
+}
+
+.error-container h1 {
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 5px;
+}
+
+.error-container p {
+  color: #6b7280;
+  max-width: 450px;
+}
+
+.error-container button {
+  border: none;
+  padding: 12px 22px;
+  background-color: #f97316;
+  color: white;
+  border-radius: 8px;
+  font-weight: 700;
+  margin-top: 10px;
+}
